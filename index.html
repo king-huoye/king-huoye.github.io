@@ -54,12 +54,14 @@
                 <span class="brand-name">霍烨景 <small>/ Elrond</small></span>
             </a>
 
-            <div class="nav-links" data-nav-links>
+            <div class="nav-links" id="site-navigation" data-nav-links>
                 <a href="#about">关于</a>
                 <a href="#research">研究</a>
                 <a href="#publications">论文</a>
                 <a href="#projects">项目</a>
+                <a href="#toolkit">技能</a>
                 <a href="#notes">笔记</a>
+                <a href="#contact">联系</a>
             </div>
 
             <div class="nav-actions">
@@ -67,7 +69,7 @@
                     <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
                     <span class="theme-icon theme-icon-moon" aria-hidden="true">◐</span>
                 </button>
-                <button class="icon-button menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false" data-menu-toggle>
+                <button class="icon-button menu-toggle" type="button" aria-label="打开导航菜单" aria-controls="site-navigation" aria-expanded="false" data-menu-toggle>
                     <span></span><span></span>
                 </button>
             </div>
@@ -150,6 +152,11 @@
                 <div class="about-copy" data-reveal>
                     <p class="lead">我关注计算机视觉系统如何更准确地理解“质量”，以及多模态信息如何在真实世界的不完整数据中稳定协同。</p>
                     <p>在广东工业大学攻读计算机技术硕士期间，我围绕无参考图像质量评估和多模态医学分类开展研究，也参与三维姿态估计、图像生成等方向的合作。比起停留在模型指标上，我更在意一个方法能否被解释、被复现，并最终解决具体问题。</p>
+                    <div class="education-note" aria-label="教育背景">
+                        <p>EDUCATION / 教育背景</p>
+                        <div><strong>计算机技术硕士</strong><span>广东工业大学</span></div>
+                        <div><strong>计算机科学与技术学士</strong><span>佛山大学</span></div>
+                    </div>
                     <div class="principles">
                         <div><span>01</span><strong>Research</strong><small>从问题出发，验证方法边界</small></div>
                         <div><span>02</span><strong>Engineering</strong><small>关注效率、鲁棒性与落地</small></div>
@@ -262,7 +269,10 @@
                         <p class="section-index">04 / PROJECTS</p>
                         <h2 id="projects-title">工程实践</h2>
                     </div>
-                    <p>把研究方法拆解为可靠、可测量、可交付的系统能力。</p>
+                    <div class="section-intro">
+                        <p>把研究方法拆解为可靠、可测量、可交付的系统能力。</p>
+                        <a class="text-link" href="https://github.com/king-huoye" target="_blank" rel="noopener noreferrer">GitHub 主页</a>
+                    </div>
                 </div>
 
                 <div class="project-grid">
@@ -284,7 +294,7 @@
             </div>
         </section>
 
-        <section class="section toolkit-section" aria-labelledby="toolkit-title">
+        <section class="section toolkit-section" id="toolkit" aria-labelledby="toolkit-title">
             <div class="shell split-layout">
                 <div class="section-heading" data-reveal>
                     <p class="section-index">05 / TOOLKIT</p>
@@ -295,11 +305,6 @@
                     <div class="tool-row"><span>AI Frameworks</span><p>PyTorch · TensorFlow</p></div>
                     <div class="tool-row"><span>Vision</span><p>OpenCV · YOLO · OpenPose</p></div>
                     <div class="tool-row"><span>LLM Applications</span><p>Dify · RAGFlow</p></div>
-                    <div class="education-note">
-                        <p>EDUCATION</p>
-                        <div><strong>计算机技术硕士</strong><span>广东工业大学</span></div>
-                        <div><strong>计算机科学与技术学士</strong><span>佛山大学</span></div>
-                    </div>
                 </div>
             </div>
         </section>
@@ -311,7 +316,10 @@
                         <p class="section-index">06 / NOTES</p>
                         <h2 id="notes-title">学习与思考</h2>
                     </div>
-                    <a class="text-link" href="interview-notes.html">浏览全部笔记 <span aria-hidden="true">→</span></a>
+                    <div class="notes-links">
+                        <a class="text-link" href="interview-notes.html">浏览全部笔记 <span aria-hidden="true">→</span></a>
+                        <a class="text-link" href="https://blog.csdn.net/kingJamesbond" target="_blank" rel="noopener noreferrer">CSDN 博客</a>
+                    </div>
                 </div>
                 <div class="notes-grid">
                     <a class="note-card" href="notes_template.html?note=Transformer" data-reveal>
@@ -344,6 +352,7 @@
                 </div>
                 <div class="contact-actions">
                     <a class="button button-accent" href="mailto:2112305121@mail2.gdut.edu.cn">发送邮件 <span aria-hidden="true">↗</span></a>
+                    <p class="contact-email">2112305121@mail2.gdut.edu.cn</p>
                     <div class="social-links" aria-label="社交链接">
                         <a href="https://github.com/king-huoye" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                         <a href="https://blog.csdn.net/kingJamesbond" target="_blank" rel="noopener noreferrer">CSDN ↗</a>
